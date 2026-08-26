@@ -72,7 +72,7 @@ You can find my CV pdf [here](/Igor_Shalyminov.pdf).
       <img src="https://github.com/ishalyminov/lorem/raw/main/play/listings/en-US/graphics/feature-graphic/feature_graphic_1024x500.png" alt="Lorem App">
     </a>
     <h3>📱 Lorem</h3>
-    <p>Android app for generating placeholder text.</p>
+    <p>Privacy-first location reminders for Android.</p>
     <a href="https://play.google.com/store/apps/details?id=com.shalyminov.lorem" class="btn" target="_blank">Get on Google Play</a>
   </div>
 
