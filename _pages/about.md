@@ -14,6 +14,12 @@ You can find my CV pdf [here](/Igor_Shalyminov.pdf).
 
 ---
 
+## 📰 news
+
+- **Dec 2026**: Our model technical report [**"Post-Training Nemotron for Deep Research: Specialize, Rebalance, Refine, and Audit"**](https://labs.scale.com/papers/post-training-nemotron-for-deep-research) is out at Scale AI. The resulting agent achieves the highest reported scores among compared 30B-class agents on HLE, GAIA, and DeepSearchQA while preserving general reasoning — and the [model checkpoint is on HuggingFace](https://huggingface.co/ScaleAI/Nemotron-3.5-Lightning-30B-A3B-DeepResearch). 🚀
+
+---
+
 ## 🐈 projects
 
 *Fun & useful stuff I do outside work (also the reason I never go out)*
